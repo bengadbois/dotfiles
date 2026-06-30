@@ -196,6 +196,15 @@ return {
 					end,
 				},
 			})
+
+			-- When cursor hovering over an error, popup the error
+			vim.api.nvim_create_augroup("DiagnosticFloat", { clear = true })
+			vim.api.nvim_create_autocmd("CursorHold", {
+				group = "DiagnosticFloat",
+				callback = function()
+					vim.diagnostic.open_float(nil, { focusable = false })
+				end,
+			})
 		end,
 	},
 }
