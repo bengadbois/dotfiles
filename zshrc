@@ -32,6 +32,7 @@ setopt HIST_SAVE_NO_DUPS         # Don't write duplicate entries in the history 
 #
 # Keybindings
 #
+bindkey -v
 bindkey \^U backward-kill-line
 bindkey \^K kill-line
 
